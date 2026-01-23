@@ -1,218 +1,543 @@
-﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html><head></head><body>
+<!DOCTYPE html> 
 
+<html lang="en-GB"> 
 
-    
-    
-    
+<head> 
 
-    
+    <meta charset="UTF-8"> 
 
-    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
 
+    <title>Border Countryside Farm</title> 
 
+ 
 
+    <script src="https://cdn.tailwindcss.com"></script> 
 
-    
-    <header class="bg-[#355f4b] text-white sticky top-0 z-50 shadow-md">
-        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+ 
 
-            <div class="text-center md:text-left mb-3 md:mb-0">
-                <h1 class="text-3xl font-bold">Border Countryside Farm</h1>
-                <p class="text-sm text-green-100 italic">
-                    A countryside stop between Edinburgh and Carlisle
-                </p>
-            </div>
+    <style> 
 
-            <nav>
-                <ul class="flex space-x-6 text-lg">
-                    <li>Home</li>
-                    <li>Attractions</li>
-                    <li>Shop &amp; Cafe</li>
-                    <li>Visit</li>
-                </ul>
-            </nav>
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Outfit:wght@300;400;600&display=swap'); 
 
-        </div>
-    </header>
+ 
 
-    
-    <main class="flex-grow">
+        :root { 
 
-        
-        <div class="page-transition">
+            --farm-green: #2a5340; 
 
-            <section class="hero-bg h-[480px] flex items-center justify-center text-center text-white px-4">
-                <div class="max-w-3xl">
-                    <h2 class="text-5xl font-bold mb-6">
-                        Enjoy the Scottish Countryside
-                    </h2>
-                    <p class="text-xl mb-8">
-                        A welcoming farm attraction for families, visitors and travellers.
-                    </p>
-                    
-                        Plan Your Visit
-                    
-                </div>
-            </section>
+            --farm-accent: #e6b566; 
 
-            <section class="py-16 container mx-auto px-4">
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            --farm-dark: #4e342e; 
 
-                    <div class="bg-white p-8 rounded-2xl shadow-sm text-center border-t-4 border-[#355f4b] card-hover transition">
-                        <div class="text-4xl mb-4">&#128104;‍&#128105;‍&#128102;</div>
-                        <h3 class="text-2xl font-semibold mb-3">Family Activities</h3>
-                        <p class="text-gray-600 mb-4">
-                            Visit our small animal area and enjoy outdoor play spaces.
-                        </p>
-                        
-                            See Activities →
-                        
-                    </div>
+            --farm-light: #f7f4ef; 
 
-                    <div class="bg-white p-8 rounded-2xl shadow-sm text-center border-t-4 border-[#e6b566] card-hover transition">
-                        <div class="text-4xl mb-4">&#127806;</div>
-                        <h3 class="text-2xl font-semibold mb-3">Farm Shop</h3>
-                        <p class="text-gray-600 mb-4">
-                            Local food, plants and seasonal products from the area.
-                        </p>
-                        
-                            Visit Shop →
-                        
-                    </div>
+        } 
 
-                    <div class="bg-white p-8 rounded-2xl shadow-sm text-center border-t-4 border-[#4e342e] card-hover transition">
-                        <div class="text-4xl mb-4">☕</div>
-                        <h3 class="text-2xl font-semibold mb-3">Cafe Stop</h3>
-                        <p class="text-gray-600 mb-4">
-                            A relaxing cafe with hot food and homemade cakes.
-                        </p>
-                        
-                            View Cafe →
-                        
-                    </div>
+ 
 
-                </div>
-            </section>
+        body { 
 
-        </div>
+            font-family: 'Outfit', sans-serif; 
 
-        
-        <div class="hidden page-transition py-12 container mx-auto px-4">
-            <h2 class="text-4xl font-bold text-[#355f4b] mb-8">Things to Do</h2>
+            background-color: var(--farm-light); 
 
-            <div class="space-y-10">
+        } 
 
-                <div class="flex flex-col md:flex-row gap-8 bg-white rounded-3xl overflow-hidden shadow-sm">
-                    <img src="https://i2.wp.com/njmom.com/wp-content/uploads/2016/09/pettingzoonewjerseynj.jpg" class="w-full md:w-1/2 h-64 object-cover" alt="Animals"/>
-                    <div class="p-8">
-                        <h3 class="text-3xl font-bold mb-4 text-[#4e342e]">Petting Area</h3>
-                        <p class="text-gray-700">
-                            Children can meet friendly animals in a safe environment.
-                        </p>
-                    </div>
-                </div>
+ 
 
-            <div class="flex flex-col md:flex-row-reverse gap-8 items-center bg-white rounded-3xl overflow-hidden shadow-sm">
-                <img src="https://www.theworldbucketlist.com/wp-content/uploads/2022/04/dalkeith.jpg" alt="Woodland walks and play park" class="w-full md:w-1/2 h-64 object-cover"/>
-                
-                <div class="p-8">
-                    <h3 class="text-3xl font-bold mb-4 text-[#4e342e]">
-                        Walks and Play Park
-                 </h3>
-                 <p class="text-lg text-gray-700 leading-relaxed">
-                  Enjoy peaceful woodland walks and a safe outdoor play park.
-                 This area is perfect for families with young children.
-                 </p>
-                </div>
-              </div>
-            </div>
-        </div>
+        h1, h2, h3 { 
 
-        
-        <div class="hidden page-transition py-12 container mx-auto px-4">
-            <h2 class="text-4xl font-bold text-[#355f4b] mb-8">Shop &amp; Cafe</h2>
+            font-family: 'Fredoka', sans-serif; 
 
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        } 
 
-                <div class="bg-white p-8 rounded-3xl shadow-sm">
-                    <h3 class="text-3xl font-bold mb-4 text-[#4e342e]">&#128717;️Farm Shop</h3>
-                    <p class="text-gray-700">
-                        We sell fresh produce, plants and local goods.
-                    </p>
-                </div>
+ 
 
-                <div class="bg-white p-8 rounded-3xl shadow-sm">
-                    <h3 class="text-3xl font-bold mb-4 text-[#4e342e]">&#129360;Cafe</h3>
-                    <p class="text-gray-700">
-                        A comfortable cafe for visitors and travellers.
-                    </p>
-                </div>
+        .nav-link { 
 
-            </div>
-        </div>
+            position: relative; 
 
-        
-        <div class="hidden page-transition py-12 container mx-auto px-4">
-            <h2 class="text-4xl font-bold text-[#355f4b] mb-8 text-center">Plan Your Visit</h2>
+            transition: color 0.3s ease; 
 
-            <div class="max-w-4xl mx-auto bg-white p-10 rounded-3xl shadow-lg grid md:grid-cols-2 gap-10">
+        } 
 
-                <div>
-                    <h3 class="text-2xl font-bold mb-3 text-[#4e342e]">&#128205;Location</h3>
-                    <p class="text-gray-700 mb-4">
-                        Located on the route between Edinburgh and Carlisle.
-                    </p>
-                    <div class="bg-gray-200 h-40 rounded-xl flex items-center justify-center italic text-gray-500">
-                        Map placeholder
-                    </div>
-                </div>
+ 
 
-                <div>
-                    <h3 class="text-2xl font-bold mb-3 text-[#4e342e]">&#128368;️Opening Times</h3>
-                    <ul class="space-y-2 text-gray-700">
-                        <li>Monday – Friday: 09:00 – 17:00</li>
-                        <li>Saturday: 10:00 – 18:00</li>
-                        <li>Sunday: 10:00 – 16:00</li>
-                    </ul>
-                </div>
+        .nav-link::after { 
 
-            </div>
-        </div>
+            content: ''; 
 
-    </main>
+            position: absolute; 
 
-    
-    <footer class="bg-gray-900 text-gray-400 py-8 text-center">
-        <p class="text-white font-semibold mb-2">Border Countryside Farm</p>
-        <p class="text-sm">
-            Family fun and local produce in the Scottish Borders.
-        </p>
-    </footer>
+            width: 0; 
 
-    
+            height: 2px; 
 
+            bottom: -3px; 
 
-<script type="module" src="https://s.brightspace.com/lib/bsi/2026.1.206/unbundled/mathjax.js"></script><script type="text/javascript">document.addEventListener('DOMContentLoaded', function() {
-					if (document.querySelector('math, .d2l-element, .d2l-cplus-layout') || /\$\$|\\\(|\\\[|\\begin{|\\ref{|\\eqref{/.test(document.body.innerHTML)) {
-						document.querySelectorAll('mspace[linebreak="newline"]').forEach(elm => {
-							elm.setAttribute('style', 'display: block; height: 0.5rem;');
-						});
+            left: 0; 
 
-						document.querySelectorAll('math mmultiscripts > none').forEach(elm => {
-							const mrow = document.createElementNS('http://www.w3.org/1998/Math/MathML', 'mrow');
-							elm.replaceWith(mrow);
-						});
+            background-color: var(--farm-accent); 
 
-						window.D2L.MathJax.loadMathJax({
-							outputScale: 1.5,
-							renderLatex: true,
-							enableMML3Support: false
-						});
-					}
-				});</script><script type="module" src="https://s.brightspace.com/lib/bsi/2026.1.206/unbundled/prism.js"></script><script type="text/javascript">document.addEventListener('DOMContentLoaded', function() {
-					document.querySelectorAll('.d2l-code').forEach(code => {
-						window.D2L.Prism.formatCodeElement(code);
-					});
-				});</script><script type="module" src="https://s.brightspace.com/lib/bsi/2026.1.206/unbundled/embeds.js"></script><script type="text/javascript">document.addEventListener('DOMContentLoaded', function() {
-					window.D2L.EmbedRenderer.renderEmbeds(document.body);
-				});</script></body></html>
+            transition: width 0.3s ease; 
+
+        } 
+
+ 
+
+        .nav-link:hover::after { 
+
+            width: 100%; 
+
+        } 
+
+ 
+
+        .page-transition { 
+
+            animation: fadeIn 0.4s ease-out; 
+
+        } 
+
+ 
+
+        @keyframes fadeIn { 
+
+            from { 
+
+                opacity: 0; 
+
+                transform: translateY(10px); 
+
+            } 
+
+            to { 
+
+                opacity: 1; 
+
+                transform: translateY(0); 
+
+            } 
+
+        } 
+
+ 
+
+        .hero-bg { 
+
+            background: 
+
+            linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+
+            url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&q=80&w=2000'); 
+
+            background-size: cover; 
+
+            background-position: center; 
+
+        } 
+
+ 
+
+        .card-hover:hover { 
+
+            transform: translateY(-5px); 
+
+            box-shadow: 0 10px 20px rgba(0,0,0,0.12); 
+
+        } 
+
+    </style> 
+
+</head> 
+
+ 
+
+<body class="flex flex-col min-h-screen"> 
+
+ 
+
+    <!-- Header --> 
+
+    <header class="bg-[#355f4b] text-white sticky top-0 z-50 shadow-md"> 
+
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center"> 
+
+ 
+
+            <div class="text-center md:text-left mb-3 md:mb-0"> 
+
+                <h1 class="text-3xl font-bold">Border Countryside Farm</h1> 
+
+                <p class="text-sm text-green-100 italic"> 
+
+                    A countryside stop between Edinburgh and Carlisle 
+
+                </p> 
+
+            </div> 
+
+ 
+
+            <nav> 
+
+                <ul class="flex space-x-6 text-lg"> 
+
+                    <li><button onclick="showPage('home')" class="nav-link hover:text-[#e6b566]">Home</button></li> 
+
+                    <li><button onclick="showPage('attractions')" class="nav-link hover:text-[#e6b566]">Attractions</button></li> 
+
+                    <li><button onclick="showPage('shop')" class="nav-link hover:text-[#e6b566]">Shop & Cafe</button></li> 
+
+                    <li><button onclick="showPage('visit')" class="nav-link hover:text-[#e6b566]">Visit</button></li> 
+
+                </ul> 
+
+            </nav> 
+
+ 
+
+        </div> 
+
+    </header> 
+
+ 
+
+    <!-- Main --> 
+
+    <main class="flex-grow"> 
+
+ 
+
+        <!-- Home --> 
+
+        <div id="page-home" class="page-transition"> 
+
+ 
+
+            <section class="hero-bg h-[480px] flex items-center justify-center text-center text-white px-4"> 
+
+                <div class="max-w-3xl"> 
+
+                    <h2 class="text-5xl font-bold mb-6"> 
+
+                        Enjoy the Scottish Countryside 
+
+                    </h2> 
+
+                    <p class="text-xl mb-8"> 
+
+                        A welcoming farm attraction for families, visitors and travellers. 
+
+                    </p> 
+
+                    <button onclick="showPage('visit')" 
+
+                        class="bg-[#e6b566] text-[#4e342e] px-8 py-3 rounded-full font-bold text-lg hover:bg-yellow-400 transition"> 
+
+                        Plan Your Visit 
+
+                    </button> 
+
+                </div> 
+
+            </section> 
+
+ 
+
+            <section class="py-16 container mx-auto px-4"> 
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8"> 
+
+ 
+
+                    <div class="bg-white p-8 rounded-2xl shadow-sm text-center border-t-4 border-[#355f4b] card-hover transition"> 
+
+                        <div class="text-4xl mb-4">🐑</div> 
+
+                        <h3 class="text-2xl font-semibold mb-3">Family Activities</h3> 
+
+                        <p class="text-gray-600 mb-4"> 
+
+                            Visit our small animal area and enjoy outdoor play spaces. 
+
+                        </p> 
+
+                        <button onclick="showPage('attractions')" class="text-[#355f4b] font-bold hover:underline"> 
+
+                            See Activities → 
+
+                        </button> 
+
+                    </div> 
+
+ 
+
+                    <div class="bg-white p-8 rounded-2xl shadow-sm text-center border-t-4 border-[#e6b566] card-hover transition"> 
+
+                        <div class="text-4xl mb-4">🌿</div> 
+
+                        <h3 class="text-2xl font-semibold mb-3">Farm Shop</h3> 
+
+                        <p class="text-gray-600 mb-4"> 
+
+                            Local food, plants and seasonal products from the area. 
+
+                        </p> 
+
+                        <button onclick="showPage('shop')" class="text-[#355f4b] font-bold hover:underline"> 
+
+                            Visit Shop → 
+
+                        </button> 
+
+                    </div> 
+
+ 
+
+                    <div class="bg-white p-8 rounded-2xl shadow-sm text-center border-t-4 border-[#4e342e] card-hover transition"> 
+
+                        <div class="text-4xl mb-4">☕</div> 
+
+                        <h3 class="text-2xl font-semibold mb-3">Cafe Stop</h3> 
+
+                        <p class="text-gray-600 mb-4"> 
+
+                            A relaxing cafe with hot food and homemade cakes. 
+
+                        </p> 
+
+                        <button onclick="showPage('shop')" class="text-[#355f4b] font-bold hover:underline"> 
+
+                            View Cafe → 
+
+                        </button> 
+
+                    </div> 
+
+ 
+
+                </div> 
+
+            </section> 
+
+ 
+
+        </div> 
+
+ 
+
+        <!-- Attractions --> 
+
+        <div id="page-attractions" class="hidden page-transition py-12 container mx-auto px-4"> 
+
+            <h2 class="text-4xl font-bold text-[#355f4b] mb-8">Things to Do</h2> 
+
+ 
+
+            <div class="space-y-10"> 
+
+ 
+
+                <div class="flex flex-col md:flex-row gap-8 bg-white rounded-3xl overflow-hidden shadow-sm"> 
+
+                    <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&q=80&w=800" 
+
+                         class="w-full md:w-1/2 h-64 object-cover" alt="Animals"> 
+
+                    <div class="p-8"> 
+
+                        <h3 class="text-3xl font-bold mb-4 text-[#4e342e]">Petting Area</h3> 
+
+                        <p class="text-gray-700"> 
+
+                            Children can meet friendly animals in a safe environment. 
+
+                        </p> 
+
+                    </div> 
+
+                </div> 
+
+ 
+
+            <div class="flex flex-col md:flex-row-reverse gap-8 items-center bg-white rounded-3xl overflow-hidden shadow-sm"> 
+
+                <img src="https://images.unsplash.com/photo-1500534314209-a26db0f5c2a9?auto=format&fit=crop&q=80&w=800" alt="Woodland walks and play park" class="w-full md:w-1/2 h-64 object-cover"> 
+
+                 
+
+                <div class="p-8"> 
+
+                    <h3 class="text-3xl font-bold mb-4 text-[#4e342e]"> 
+
+                        Walks and Play Park 
+
+                 </h3> 
+
+                 <p class="text-lg text-gray-700 leading-relaxed"> 
+
+                  Enjoy peaceful woodland walks and a safe outdoor play park. 
+
+                 This area is perfect for families with young children. 
+
+                 </p> 
+
+                </div> 
+
+              </div> 
+
+            </div> 
+
+        </div> 
+
+ 
+
+        <!-- Shop --> 
+
+        <div id="page-shop" class="hidden page-transition py-12 container mx-auto px-4"> 
+
+            <h2 class="text-4xl font-bold text-[#355f4b] mb-8">Shop & Cafe</h2> 
+
+ 
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8"> 
+
+ 
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm"> 
+
+                    <h3 class="text-3xl font-bold mb-4 text-[#4e342e]">Farm Shop</h3> 
+
+                    <p class="text-gray-700"> 
+
+                        We sell fresh produce, plants and local goods. 
+
+                    </p> 
+
+                </div> 
+
+ 
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm"> 
+
+                    <h3 class="text-3xl font-bold mb-4 text-[#4e342e]">Cafe</h3> 
+
+                    <p class="text-gray-700"> 
+
+                        A comfortable cafe for visitors and travellers. 
+
+                    </p> 
+
+                </div> 
+
+ 
+
+            </div> 
+
+        </div> 
+
+ 
+
+        <!-- Visit --> 
+
+        <div id="page-visit" class="hidden page-transition py-12 container mx-auto px-4"> 
+
+            <h2 class="text-4xl font-bold text-[#355f4b] mb-8 text-center">Plan Your Visit</h2> 
+
+ 
+
+            <div class="max-w-4xl mx-auto bg-white p-10 rounded-3xl shadow-lg grid md:grid-cols-2 gap-10"> 
+
+ 
+
+                <div> 
+
+                    <h3 class="text-2xl font-bold mb-3 text-[#4e342e]">Location</h3> 
+
+                    <p class="text-gray-700 mb-4"> 
+
+                        Located on the route between Edinburgh and Carlisle. 
+
+                    </p> 
+
+                    <div class="bg-gray-200 h-40 rounded-xl flex items-center justify-center italic text-gray-500"> 
+
+                        Map placeholder 
+
+                    </div> 
+
+                </div> 
+
+ 
+
+                <div> 
+
+                    <h3 class="text-2xl font-bold mb-3 text-[#4e342e]">Opening Times</h3> 
+
+                    <ul class="space-y-2 text-gray-700"> 
+
+                        <li>Monday – Friday: 09:00 – 17:00</li> 
+
+                        <li>Saturday: 10:00 – 18:00</li> 
+
+                        <li>Sunday: 10:00 – 16:00</li> 
+
+                    </ul> 
+
+                </div> 
+
+ 
+
+            </div> 
+
+        </div> 
+
+ 
+
+    </main> 
+
+ 
+
+    <!-- Footer --> 
+
+    <footer class="bg-gray-900 text-gray-400 py-8 text-center"> 
+
+        <p class="text-white font-semibold mb-2">Border Countryside Farm</p> 
+
+        <p class="text-sm"> 
+
+            Family fun and local produce in the Scottish Borders. 
+
+        </p> 
+
+    </footer> 
+
+ 
+
+    <script> 
+
+        function showPage(pageId) { 
+
+            const pages = ['home', 'attractions', 'shop', 'visit']; 
+
+            pages.forEach(p => { 
+
+                document.getElementById('page-' + p).classList.add('hidden'); 
+
+            }); 
+
+            document.getElementById('page-' + pageId).classList.remove('hidden'); 
+
+            window.scrollTo(0, 0); 
+
+        } 
+
+    </script> 
+
+ 
+
+</body> 
+
+</html> 
